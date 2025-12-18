@@ -1,0 +1,3 @@
+Este modelo para redação de documentos em LaTeX para trabalhos da UTFPR busca facilitar o processo de escrita, reduzindo as preocupações do estudante para o conteúdo e não para o formato do texto. Para isso, no entanto, é necessário indicar com comandos LaTeX os elementos específicos do conteúdo, como figuras, tabelas, citações, fórmulas e afins. Esta wiki organiza a documentação referente a isto.
+
+  * [[Citação de trabalho]]
