@@ -1,0 +1,6 @@
+Uma vez definido o trabalho nas referências (conforme descrito em [[Referência à trabalho]]), temos três opções para usá-lo no texto. Na área de Exatas e Engenharias, usualmente usamos a citação indireta, em que o texto do trabalho citado faz parte da frase do parágrafo usual do trabalho, sem a delimitação por aspas. Em outras áreas, é mais comum usarmos a citação direta, em que temos duas opções: o texto está inserido em um parágrafo e é delimitado por aspas; ou o texto está em um parágrafo específico, com recuo diferenciado.
+
+Para o caso da citação indireta ou na citação direta no meio de um parágrafo, os dois tipos de comandos mais utilizados são: `\cite` ou `\citep` ou `\parencite`; e `\citeonline` ou `\citet` ou `\textcite`. Em comum para todos eles, temos que deve ser informada a chave identificadora do trabalho referenciado (`bibkey`). Os comandos `\cite`, `\citep` e `\parencite` geram uma citação em que os dados de autoria são mostrados entre parênteses. Neste caso, o usual é usar o comando ao final do texto sendo citado.
+
+Os comandos `\citet`, `\citeonline` e `\textcite` geram uma citação em que parte dos dados de autoria são mostrados como parte do texto, com os nomes dos autores, enquanto o ano do trabalho aparece entre parênteses. Neste caso, geralmente o comando é usado antes do texto sendo citado.
+
